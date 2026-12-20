@@ -85,17 +85,6 @@ Currently building in the AI infrastructure & agentic systems space.
 </table>
 ---
 
-## experience
-
-| role | org | period |
-|------|-----|--------|
-| Backend Engineering Intern | Chainfly | Jun – Aug 2025 |
-| Head of Events | IEEE Student Chapter, MUJ | Jul 2024 – Apr 2025 |
-| Operations Core | TEDxManipalUniversityJaipur | Oct 2024 – Jan 2025 |
-| Incoming Coordinator | IAESTE India LC MUJ | Jan – Sep 2024 |
-
----
-
 <div align="center">
 
 *open to internships in backend engineering, AI infrastructure, and agentic systems*
